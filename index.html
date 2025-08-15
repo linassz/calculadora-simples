@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADO 01</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="container"> 
+    <h1> */ CALCULADORA +- </h1>
+  
+    <form>
+    
+        <label for="Valor 1">  <b>Valor 01</b> </label>
+        <input type="text" id="valor1" name="valor1"> <br> <br>
+
+        <label for="Valor 2"> <b> Valor 02</b></label>
+        <input type="text" id="valor2" name="valor2"> <br>
+        
+        <b><br>Opções</b> <br>
+        <input type="radio" id="soma" name="operacao" value="soma">
+        <label for="soma">SOMA </label><br>
+
+        <input type="radio" id="subtracao" name="operacao" value="subtracao">
+        <label for="subtracao">SUBTRAÇÃO</label><br>
+
+        <input type="radio" id="multiplicacao" name="operacao" value="multiplicacao">
+        <label for="multiplicacao">MULTIPLICAÇÃO</label><br>
+
+        <input type="radio" id="divisao" name="operacao" value="divisao">
+        <label for="divisao">DIVISÃO</label><br>
+
+        <b><br>Resultado</b>
+        <input type="text" id="resultados" name="resultados"> <br>
+        
+        <div class="btn-container">
+    <input type="button" value="Calcular" onclick="calcular()">
+        </div>
+  </div>
+    </form>
+</body>
+</html>
